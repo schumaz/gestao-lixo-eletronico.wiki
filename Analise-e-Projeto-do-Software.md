@@ -6,7 +6,7 @@ Esta página explica como o sistema foi estruturado por dentro, como os módulos
 
 ## Projeto Arquitetural
 
-[INSERIR GRAFICO AQUI (DIAGRAMA DE ARQUITETURA)]
+![Modelagem Arquitetural](images/modelagem-arquitetural-camadas.jpg)
 
 O sistema segue uma **arquitetura híbrida em camadas**, rodando a interface desktop JavaFX e o backend Spring Boot dentro do mesmo processo Java.
 
@@ -27,7 +27,7 @@ Essa organização divide a aplicação em quatro camadas claras:
 
 ## Projeto de Componentes
 
-[INSERIR GRAFICO AQUI (DIAGRAMA DE COMPONENTES / PACOTES)]
+![Diagrama de Componentes e Pacotes](images/pacotes.png)
 
 Todo o código Java fica sob o pacote base `com.residuos.lixoeletronico`, dividido em sete pacotes principais:
 
@@ -43,7 +43,7 @@ Todo o código Java fica sob o pacote base `com.residuos.lixoeletronico`, dividi
 
 ### Modelo de domínio
 
-[INSERIR GRAFICO AQUI (DIAGRAMA DE CLASSES)]
+![Modelo de Domínio](images/diagrama-de-classes.jpeg)
 
 No banco e no domínio, as quatro entidades centrais se relacionam assim:
 
